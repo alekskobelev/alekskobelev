@@ -1,12 +1,22 @@
 # 👋 Привет, я Александр Скобелев
 
-**QA Engineer** | Функциональное и интеграционное тестирование, API, логи и мониторинг
+**QA Engineer** | Manual • REST / SOAP API • Web • Mobile  
+Москва, м. Измайловская • Полная занятость • Удалённо / гибрид / офис
 
-Я пришел в тестирование осознанно из технического инжиниринга: работаю с CAD/CAM-системами и 3D-сканированием, разрабатывал и отлаживал программные модули и постпроцессоры для станков с ЧПУ. Со временем сфокусировался на тестировании веб-сервисов и цифровых продуктов, сохраняя параллельную связь с инженерными задачами.
+Тестирую веб-сервисы, клиентские порталы (B2B/B2C), внутреннюю CRM, мобильные сценарии и интеграции **более 3 лет**. До перехода в QA **более 5 лет** работал в промышленном инжиниринге: отлаживал сложные системы и разрабатывал программные модули (постпроцессоры для станков с ЧПУ).
 
-В работе веду задачи и баг-репорты в Яндекс Трекере, пишу тест-кейсы в TestIT и чек-листы в Miro. Тестирую веб-сервисы, мобильные сценарии и API через Postman (коллекции, Mock Servers, автотесты на JavaScript), Swagger, SoapUI и Charles Proxy. Причины сбоев ищу через Chrome DevTools, SQL-запросы в PostgreSQL (DBeaver), MongoDB, Sentry, Kibana, Grafana и Jaeger, а тестовые окружения поднимаю в Docker и Linux.
+В работе веду задачи и баг-репорты в Яндекс Трекере, пишу подробные тест-кейсы в TestIT и чек-листы в Miro. Тестирую Web, Mobile и API (REST, SOAP/WSDL, WebSocket) через Postman (коллекции, окружения, Mock Servers, импорт cURL, автотесты на JavaScript), Swagger, SoapUI, WireMock и Charles Proxy. Причины сбоев локализую через Chrome DevTools, SQL-запросы в PostgreSQL (DBeaver, Metabase), MongoDB Compass, очереди Apache Kafka, Sentry, Kibana, Grafana, Jaeger и Яндекс Метрику, а тестовые окружения поднимаю в Docker и Linux. Использую GPT-нейросети на обезличенных данных для генерации тестовых данных и сборки локальных стендов (без передачи NDA-данных).
 
-В открытом GitHub публикую только личные обезличенные стенды и коллекции проверок — рабочие проекты находятся в закрытом контуре.
+В открытом GitHub публикую только личные обезличенные стенды и учебные проекты — рабочие проекты находятся в закрытом корпоративном контуре.
+
+---
+
+## 🚀 Ключевые репозитории
+
+- **[Aleksander_Skobelev_QA](https://github.com/alekskobelev/Aleksander_Skobelev_QA)** — сайт-визитка QA-инженера ([открыть онлайн](https://alekskobelev.github.io/Aleksander_Skobelev_QA/))
+- **[qa_kit](https://github.com/alekskobelev/qa_kit)** — локальная Docker Compose лаборатория для тестирования API (REST, GraphQL, SOAP, WebSocket, gRPC, Kafka, PostgreSQL, Kibana, Grafana, Sentry)
+- **[autotesting_JavaScript_Cypress](https://github.com/alekskobelev/autotesting_JavaScript_Cypress)** — UI-автотесты на JavaScript и Cypress (практика)
+- **[test_users](https://github.com/alekskobelev/test_users)** — Telegram-бот на Python (`Faker`, `unittest`) для генерации тестовых пользователей в JSON
 
 ---
 
@@ -36,7 +46,7 @@
   <img src="https://cdn.icon-icons.com/icons2/3053/PNG/512/charles_proxy_macos_bigsur_icon_190302.png" title="Charles Proxy" alt="Charles Proxy" width="40" height="40"/>&nbsp;
 </div>
 
-## Логи и мониторинги
+## Логи и мониторинг
 <div>
   <img src="https://raw.githubusercontent.com/maliceio/kibana/master/docs/kibana-logo.png" title="Kibana" alt="Kibana" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Sentry.svg" title="Sentry" alt="Sentry" width="40" height="40"/>&nbsp;
@@ -63,7 +73,7 @@
 
 ## Автотесты и инструменты
 <div>
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" title="JavaScript (Postman)" alt="JavaScript" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" title="JavaScript (Postman / Cypress)" alt="JavaScript" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" title="GitHub Actions" alt="GitHub Actions" width="40" height="40"/>&nbsp;
   <img src="https://user-images.githubusercontent.com/25181517/192108376-c675d39b-90f6-4073-bde6-5a9291644657.png" title="GitLab" alt="GitLab" width="40" height="40"/>&nbsp;
@@ -74,11 +84,12 @@
 
 ## 🎯 Практика
 
-- **Интеграционное тестирование:** проверка взаимодействия сервисов и очередей сообщений через Apache Kafka
-- **API тестирование:** REST / SOAP, проверка контрактов, валидация данных, Mock Servers и автотесты в Postman (JS)
-- **Анализ логов:** Kibana, grep-фильтрация в терминале, tail -f
-- **Мониторинг:** Grafana, Sentry, Jaeger для трассировки
-- **Базы данных:** SQL-запросы в PostgreSQL через DBeaver и Metabase, работа с MongoDB
+- **Интеграционное тестирование:** проверка взаимодействия сервисов, внешних интеграций и очередей сообщений через Apache Kafka
+- **API тестирование:** REST / SOAP (WSDL) / WebSocket, проверка контрактов, валидация данных, WireMock, Mock Servers, импорт cURL и автотесты в Postman (JS)
+- **Автоматизация и нагрузочное (практика):** UI-автотесты на Cypress (JS), нагрузочные сценарии в JMeter, GraphQL / gRPC в стенде QA Kit
+- **Анализ логов и трафика:** Chrome DevTools, Charles Proxy, Kibana, `grep`-фильтрация в терминале, `tail -f`
+- **Мониторинг и аналитика:** Grafana, Sentry, Jaeger для трассировки, Яндекс Метрика
+- **Базы данных:** SQL-запросы (CRUD, JOIN, GROUP BY) в PostgreSQL через DBeaver и Metabase, работа с MongoDB Compass
 
 ---
 
@@ -89,6 +100,8 @@
 ---
 
 ## 📫 Контакты
+
+Предпочитаемый способ связи — телефон `+7 (987) 442-57-05` или Telegram.
 
 [![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/alek_skobelev)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alekskobelev)
