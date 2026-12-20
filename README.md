@@ -14,7 +14,7 @@
 ## 🚀 Ключевые репозитории
 
 - **[Aleksander_Skobelev_QA](https://github.com/alekskobelev/Aleksander_Skobelev_QA)** — сайт-визитка QA-инженера ([открыть онлайн](https://alekskobelev.github.io/Aleksander_Skobelev_QA/))
-- **[qa_kit](https://github.com/alekskobelev/qa_kit)** — локальная Docker Compose лаборатория для тестирования API (REST, GraphQL, SOAP, WebSocket, gRPC, Kafka, PostgreSQL, Kibana, Grafana, Sentry)
+- **[qa_kit](https://github.com/alekskobelev/qa_kit)** — локальная Docker Compose лаборатория для тестирования API: Nginx API Gateway, WireMock, Redis (`X-Cache`), Kafka, PostgreSQL, REST / GraphQL / SOAP / WebSocket / gRPC, Kibana, Grafana, Jaeger, Sentry, JMX Load Runner, интерактивный тренажёр заказов и CI
 - **[autotesting_JavaScript_Cypress](https://github.com/alekskobelev/autotesting_JavaScript_Cypress)** — UI-автотесты на JavaScript и Cypress (практика)
 - **[test_users](https://github.com/alekskobelev/test_users)** — Telegram-бот на Python (`Faker`, `unittest`) для генерации тестовых пользователей в JSON
 
@@ -86,7 +86,7 @@
 
 - **Интеграционное тестирование:** проверка взаимодействия сервисов, внешних интеграций и очередей сообщений через Apache Kafka
 - **API тестирование:** REST / SOAP (WSDL) / WebSocket, проверка контрактов, валидация данных, WireMock, Mock Servers, импорт cURL и автотесты в Postman (JS)
-- **Автоматизация и нагрузочное (практика):** UI-автотесты на Cypress (JS), нагрузочные сценарии в JMeter, GraphQL / gRPC в стенде QA Kit
+- **Автоматизация, кэш и нагрузочное (практика):** UI-автотесты на Cypress (JS), нагрузочные сценарии в JMeter / JMX Load Runner, GraphQL / gRPC, Redis (`X-Cache`), WireMock (`402/403`), Chaos-режим (`503`) и GitHub Actions CI в стенде QA Kit
 - **Анализ логов и трафика:** Chrome DevTools, Charles Proxy, Kibana, `grep`-фильтрация в терминале, `tail -f`
 - **Мониторинг и аналитика:** Grafana, Sentry, Jaeger для трассировки, Яндекс Метрика
 - **Базы данных:** SQL-запросы (CRUD, JOIN, GROUP BY) в PostgreSQL через DBeaver и Metabase, работа с MongoDB Compass
