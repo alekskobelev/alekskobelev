@@ -14,7 +14,7 @@
 ## 🚀 Ключевые репозитории
 
 - **[Aleksander_Skobelev_QA](https://github.com/alekskobelev/Aleksander_Skobelev_QA)** — сайт-визитка QA-инженера ([открыть онлайн](https://alekskobelev.github.io/Aleksander_Skobelev_QA/))
-- **[qa_kit](https://github.com/alekskobelev/qa_kit)** — локальная Docker Compose лаборатория для тестирования API: Nginx API Gateway, WireMock, Redis (`X-Cache`), Kafka, PostgreSQL, REST / GraphQL / SOAP / WebSocket / gRPC, Kibana, Grafana, Jaeger, Sentry, JMX Load Runner, интерактивный тренажёр заказов и CI
+- **[qa_kit](https://github.com/alekskobelev/qa_kit)** — локальная Docker Compose лаборатория для тестирования API: Nginx API Gateway, WireMock, Redis (`X-Cache`), Kafka (с DLQ), PostgreSQL, автонастройка Metabase, REST / GraphQL / SOAP / WebSocket / gRPC, Kibana, Grafana, Jaeger (OTLP), Sentry, JMX Load Runner, Bento-портал, тренажёр с квестом «Дело №402», `Idempotency-Key` и CI
 - **[autotesting_JavaScript_Cypress](https://github.com/alekskobelev/autotesting_JavaScript_Cypress)** — UI-автотесты на JavaScript и Cypress (практика)
 - **[test_users](https://github.com/alekskobelev/test_users)** — Telegram-бот на Python (`Faker`, `unittest`) для генерации тестовых пользователей в JSON
 
