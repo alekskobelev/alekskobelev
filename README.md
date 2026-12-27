@@ -15,7 +15,7 @@
 
 - **[Aleksander_Skobelev_QA](https://github.com/alekskobelev/Aleksander_Skobelev_QA)** — сайт-визитка QA-инженера ([открыть онлайн](https://alekskobelev.github.io/Aleksander_Skobelev_QA/))
 - **[qa_kit](https://github.com/alekskobelev/qa_kit)** — локальная Docker Compose лаборатория для тестирования API: Nginx API Gateway, WireMock, Redis (`X-Cache`), Kafka (с DLQ), PostgreSQL (русифицированные демо-данные), автонастройка Metabase, REST / GraphQL / SOAP / WebSocket / gRPC, Kibana, Grafana, Jaeger (OTLP), Sentry, JMX Load Runner, Bento-портал, тренажёр с квестом «Дело №402», `Idempotency-Key` и CI
-- **[autotesting_JavaScript_Cypress](https://github.com/alekskobelev/autotesting_JavaScript_Cypress)** — UI-автотесты на Cypress (JS / TS, Page Object, 10 учебных спеков, локальные стенды), мост запуска реального Cypress, GitHub Actions CI и интерактивный HTML-курс (12 модулей, песочница, симулятор, словарь на 68 терминов)
+- **[autotesting_JavaScript_Cypress](https://github.com/alekskobelev/autotesting_JavaScript_Cypress)** — UI-автотесты на Cypress (JS / TS, Page Object, 10 учебных спеков, локальные стенды), мост запуска реального Cypress, GitHub Actions CI и интерактивный HTML-курс ([открыть онлайн](https://alekskobelev.github.io/autotesting_JavaScript_Cypress/))
 - **[test_users](https://github.com/alekskobelev/test_users)** — Telegram-бот на Python (`Faker`, `unittest`) для генерации тестовых пользователей в JSON
 
 ---
